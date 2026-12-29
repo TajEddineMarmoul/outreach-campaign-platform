@@ -4,6 +4,10 @@ Create personalized Gmail campaigns, choose sender accounts, and control when
 messages go out. Review the audience and message before launch, then follow
 delivery progress and Gmail responses from the campaign page.
 
+![Campaign home](docs/assets/campaign-home.png)
+
+![Campaign dashboard](docs/assets/campaign-dashboard.png)
+
 The app uses **Next.js and React**, **FastAPI**, and **PostgreSQL**. Clerk handles
 browser sign-in. A delivery worker processes saved jobs independently of the browser.
 
