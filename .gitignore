@@ -3,8 +3,9 @@ __pycache__/
 .pytest_cache/
 .vercel/
 *.pyc
-.agents/skills/developing-with-streamlit/
-.claude/skills/developing-with-streamlit/
+.agents/
+.claude/
+artifacts/
 
 .env
 *.env.local
@@ -14,8 +15,8 @@ token.json
 sheets_token.json
 tokens/*.json
 
-data/outreach.db
-data/outreach_app.db
+data/*.db
+data/*.csv
 src/data/
 data/uploads/*
 !data/uploads/.gitkeep
